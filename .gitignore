@@ -1,0 +1,22 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# SSH Keys
+terraform-key2
+terraform-key2.pub
+*.pem
+*.ppk
+
+# AWS
+.aws/
+aws*
+*aws
+
+# VS Code
+.vscode/
+
+# Logs
+*.log

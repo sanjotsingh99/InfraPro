@@ -1,0 +1,53 @@
+---
+- hosts: all
+
+  become: yes
+
+  tasks:
+
+    - name: Update Apt Cache
+      apt:
+        update_cache: yes
+
+    - name: Install Apache2
+      apt:
+        name: apache2
+        state: present
+
+    - name: Install Git
+      apt:
+        name: git
+        state: present
+
+    - name: Install Curl
+      apt:
+        name: curl
+        state: present
+
+    - name: Install Unzip
+      apt:
+        name: unzip
+        state: present
+
+    - name: Start Apache
+      service:
+        name: apache2
+        state: started
+        enabled: yes
+
+    - name: Create Developer Directory
+      file:
+        path: /opt/developer
+        state: directory
+
+    - name: Create Welcome Page
+      copy:
+        dest: /var/www/html/index.html
+        content: |
+          <html>
+          <body>
+          <h1>Royal Hotel Developer Server</h1>
+          <h2>Provisioned using Terraform + Ansible</h2>
+          <h3>InfraPro Project Successful</h3>
+          </body>
+          </html>
