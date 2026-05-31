@@ -4,16 +4,18 @@
 *.tfstate.*
 .terraform.lock.hcl
 
-# SSH Keys
+# Keys
 terraform-key2
 terraform-key2.pub
 *.pem
 *.ppk
 
-# AWS
-.aws/
-aws*
-*aws
+# AWS CLI installation files
+aws/
+awscliv2.zip
+install
+LICENSE.txt
+THIRD_PARTY_LICENSES
 
 # VS Code
 .vscode/

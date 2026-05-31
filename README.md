@@ -37,8 +37,6 @@ Project_InfraPro/
 
 ├── outputs.tf
 
-├── deploy.sh
-
 └── ansible/
 
 ```
